@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090a0f">
+  <title>TikTok Auto Comment</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="shell">
+  <header>
+    <div class="brand"><div class="logo">T</div><div><b>TIKTOK</b><span>AUTO COMMENT</span></div></div>
+    <div class="live"><i></i> ЛОКАЛЬНАЯ ПАНЕЛЬ</div>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow">COMMENT WORKSPACE <span>01 / 04</span></div>
+    <h1>Твои комментарии.<br><em>Твой контроль.</em></h1>
+    <p>Собирай подходящие видео, готовь комментарии и веди историю публикаций в одном месте.</p>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><span>В очереди</span><strong id="queueCount">0</strong></div>
+    <div class="stat"><span>Опубликовано</span><strong id="postedCount">0</strong></div>
+    <div class="stat"><span>Всего видео</span><strong id="totalCount">0</strong></div>
+  </section>
+
+  <section class="panel">
+    <div class="section-head"><div><small>01 — НАСТРОЙКА</small><h2>Новый комментарий</h2></div><span class="tag">DRAFT</span></div>
+    <label>ТЕМАТИКА ПОИСКА</label>
+    <input id="topic" placeholder="Например: Minecraft, iPhone, игры">
+    <label>ТЕКСТ КОММЕНТАРИЯ</label>
+    <textarea id="comment" rows="3" placeholder="Напиши комментарий, который хочешь использовать..."></textarea>
+    <div class="hint">Совет: используй комментарии по теме конкретного видео, не публикуй одинаковый текст массово.</div>
+  </section>
+
+  <section class="panel">
+    <div class="section-head"><div><small>02 — ДОБАВЛЕНИЕ</small><h2>Добавить видео</h2></div><span class="tag muted">MANUAL LINK</span></div>
+    <label>ССЫЛКА НА ВИДЕО TIKTOK</label>
+    <input id="url" inputmode="url" placeholder="https://www.tiktok.com/@.../video/...">
+    <button class="primary" id="addBtn">Добавить в очередь <span>↗</span></button>
+    <p class="small-note">Вставь ссылку на найденное в TikTok видео. Панель не сканирует TikTok и не публикует комментарии сама.</p>
+  </section>
+
+  <section class="panel list-panel">
+    <div class="section-head"><div><small>03 — WORKFLOW</small><h2>Очередь видео</h2></div><button class="text-btn" id="refreshBtn">Обновить ↻</button></div>
+    <div id="items" class="items"><div class="empty">Пока пусто. Добавь первое видео.</div></div>
+  </section>
+
+  <footer><span>TAC · BUILD 1.0</span><span>MADE FOR MOBILE</span></footer>
+</div>
+
+<div id="toast" class="toast"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
